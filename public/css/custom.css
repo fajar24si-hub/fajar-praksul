@@ -1,0 +1,13 @@
+/* Custom styles */
+.skin-purple .main-header .navbar {
+    background-color: #605ca8;
+}
+
+.skin-purple .main-header .logo {
+    background-color: #48438f;
+}
+
+.content-wrapper {
+    background-color: #f4f6f9;
+}
+
